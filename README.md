@@ -118,6 +118,7 @@ here i add solns of leetcode ques i do so that i can make a record how many ques
 | [0078-subsets](https://github.com/sunav1411/Leetcode_solns/tree/main/0078-subsets/) | Medium |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/sunav1411/Leetcode_solns/tree/main/0108-convert-sorted-array-to-binary-search-tree/) | Easy |
 | [0118-pascals-triangle](https://github.com/sunav1411/Leetcode_solns/tree/main/0118-pascals-triangle/) | Easy |
+| [0209-minimum-size-subarray-sum](https://github.com/sunav1411/Leetcode_solns/tree/main/0209-minimum-size-subarray-sum/) | Medium |
 | [0274-h-index](https://github.com/sunav1411/Leetcode_solns/tree/main/0274-h-index/) | Medium |
 | [0396-rotate-function](https://github.com/sunav1411/Leetcode_solns/tree/main/0396-rotate-function/) | Medium |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/sunav1411/Leetcode_solns/tree/main/0453-minimum-moves-to-equal-array-elements/) | Medium |
@@ -243,6 +244,7 @@ here i add solns of leetcode ques i do so that i can make a record how many ques
 ## Sliding Window
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0209-minimum-size-subarray-sum](https://github.com/sunav1411/Leetcode_solns/tree/main/0209-minimum-size-subarray-sum/) | Medium |
 | [0395-longest-substring-with-at-least-k-repeating-characters](https://github.com/sunav1411/Leetcode_solns/tree/main/0395-longest-substring-with-at-least-k-repeating-characters/) | Medium |
 | [0594-longest-harmonious-subsequence](https://github.com/sunav1411/Leetcode_solns/tree/main/0594-longest-harmonious-subsequence/) | Easy |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/sunav1411/Leetcode_solns/tree/main/1658-minimum-operations-to-reduce-x-to-zero/) | Medium |
@@ -268,6 +270,7 @@ here i add solns of leetcode ques i do so that i can make a record how many ques
 ## Prefix Sum
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0209-minimum-size-subarray-sum](https://github.com/sunav1411/Leetcode_solns/tree/main/0209-minimum-size-subarray-sum/) | Medium |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/sunav1411/Leetcode_solns/tree/main/1524-number-of-sub-arrays-with-odd-sum/) | Medium |
 | [1621-number-of-sets-of-k-non-overlapping-line-segments](https://github.com/sunav1411/Leetcode_solns/tree/main/1621-number-of-sets-of-k-non-overlapping-line-segments/) | Medium |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/sunav1411/Leetcode_solns/tree/main/1658-minimum-operations-to-reduce-x-to-zero/) | Medium |
@@ -334,6 +337,7 @@ here i add solns of leetcode ques i do so that i can make a record how many ques
 | [0096-unique-binary-search-trees](https://github.com/sunav1411/Leetcode_solns/tree/main/0096-unique-binary-search-trees/) | Medium |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/sunav1411/Leetcode_solns/tree/main/0108-convert-sorted-array-to-binary-search-tree/) | Easy |
 | [0109-convert-sorted-list-to-binary-search-tree](https://github.com/sunav1411/Leetcode_solns/tree/main/0109-convert-sorted-list-to-binary-search-tree/) | Medium |
+| [0209-minimum-size-subarray-sum](https://github.com/sunav1411/Leetcode_solns/tree/main/0209-minimum-size-subarray-sum/) | Medium |
 | [0669-trim-a-binary-search-tree](https://github.com/sunav1411/Leetcode_solns/tree/main/0669-trim-a-binary-search-tree/) | Medium |
 | [1201-ugly-number-iii](https://github.com/sunav1411/Leetcode_solns/tree/main/1201-ugly-number-iii/) | Medium |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/sunav1411/Leetcode_solns/tree/main/1385-find-the-distance-value-between-two-arrays/) | Easy |
