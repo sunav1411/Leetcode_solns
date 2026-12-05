@@ -102,6 +102,7 @@ here i add solns of leetcode ques i do so that i can make a record how many ques
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/sunav1411/Leetcode_solns/tree/main/2911-minimum-changes-to-make-k-semi-palindromes/) | Hard |
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/sunav1411/Leetcode_solns/tree/main/2914-minimum-number-of-changes-to-make-binary-string-beautiful/) | Medium |
 | [3498-reverse-degree-of-a-string](https://github.com/sunav1411/Leetcode_solns/tree/main/3498-reverse-degree-of-a-string/) | Easy |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/sunav1411/Leetcode_solns/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/sunav1411/Leetcode_solns/tree/main/3841-palindromic-path-queries-in-a-tree/) | Hard |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/sunav1411/Leetcode_solns/tree/main/3863-minimum-operations-to-sort-a-string/) | Medium |
 | [3884-first-matching-character-from-both-ends](https://github.com/sunav1411/Leetcode_solns/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
@@ -114,6 +115,7 @@ here i add solns of leetcode ques i do so that i can make a record how many ques
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/sunav1411/Leetcode_solns/tree/main/1606-find-servers-that-handled-most-number-of-requests/) | Hard |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/sunav1411/Leetcode_solns/tree/main/2243-calculate-digit-sum-of-a-string/) | Easy |
 | [3498-reverse-degree-of-a-string](https://github.com/sunav1411/Leetcode_solns/tree/main/3498-reverse-degree-of-a-string/) | Easy |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/sunav1411/Leetcode_solns/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 ## Array
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -271,6 +273,7 @@ here i add solns of leetcode ques i do so that i can make a record how many ques
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/sunav1411/Leetcode_solns/tree/main/1541-minimum-insertions-to-balance-a-parentheses-string/) | Medium |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/sunav1411/Leetcode_solns/tree/main/1614-maximum-nesting-depth-of-the-parentheses/) | Easy |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/sunav1411/Leetcode_solns/tree/main/3420-count-non-decreasing-subarrays-after-k-operations/) | Hard |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/sunav1411/Leetcode_solns/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 ## Prefix Sum
 | Problem Name | Difficulty |
 | ------- | ------- |
