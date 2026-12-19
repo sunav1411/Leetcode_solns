@@ -102,6 +102,7 @@ here i add solns of leetcode ques i do so that i can make a record how many ques
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/sunav1411/Leetcode_solns/tree/main/1614-maximum-nesting-depth-of-the-parentheses/) | Easy |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/sunav1411/Leetcode_solns/tree/main/1807-evaluate-the-bracket-pairs-of-a-string/) | Medium |
 | [1844-replace-all-digits-with-characters](https://github.com/sunav1411/Leetcode_solns/tree/main/1844-replace-all-digits-with-characters/) | Easy |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/sunav1411/Leetcode_solns/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/sunav1411/Leetcode_solns/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/sunav1411/Leetcode_solns/tree/main/2243-calculate-digit-sum-of-a-string/) | Easy |
 | [2301-match-substring-after-replacement](https://github.com/sunav1411/Leetcode_solns/tree/main/2301-match-substring-after-replacement/) | Hard |
@@ -153,6 +154,7 @@ here i add solns of leetcode ques i do so that i can make a record how many ques
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/sunav1411/Leetcode_solns/tree/main/1658-minimum-operations-to-reduce-x-to-zero/) | Medium |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/sunav1411/Leetcode_solns/tree/main/1807-evaluate-the-bracket-pairs-of-a-string/) | Medium |
 | [1882-process-tasks-using-servers](https://github.com/sunav1411/Leetcode_solns/tree/main/1882-process-tasks-using-servers/) | Medium |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/sunav1411/Leetcode_solns/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 | [1992-find-all-groups-of-farmland](https://github.com/sunav1411/Leetcode_solns/tree/main/1992-find-all-groups-of-farmland/) | Medium |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/sunav1411/Leetcode_solns/tree/main/2088-count-fertile-pyramids-in-a-land/) | Hard |
 | [2089-find-target-indices-after-sorting-array](https://github.com/sunav1411/Leetcode_solns/tree/main/2089-find-target-indices-after-sorting-array/) | Easy |
@@ -420,6 +422,7 @@ here i add solns of leetcode ques i do so that i can make a record how many ques
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/sunav1411/Leetcode_solns/tree/main/1385-find-the-distance-value-between-two-arrays/) | Easy |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/sunav1411/Leetcode_solns/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/sunav1411/Leetcode_solns/tree/main/2472-maximum-number-of-non-overlapping-palindrome-substrings/) | Hard |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/sunav1411/Leetcode_solns/tree/main/2911-minimum-changes-to-make-k-semi-palindromes/) | Hard |
 | [3884-first-matching-character-from-both-ends](https://github.com/sunav1411/Leetcode_solns/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
