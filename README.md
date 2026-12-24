@@ -6,6 +6,7 @@ here i add solns of leetcode ques i do so that i can make a record how many ques
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0096-unique-binary-search-trees](https://github.com/sunav1411/Leetcode_solns/tree/main/0096-unique-binary-search-trees/) | Medium |
+| [0319-bulb-switcher](https://github.com/sunav1411/Leetcode_solns/tree/main/0319-bulb-switcher/) | Medium |
 | [0326-power-of-three](https://github.com/sunav1411/Leetcode_solns/tree/main/0326-power-of-three/) | Easy |
 | [0396-rotate-function](https://github.com/sunav1411/Leetcode_solns/tree/main/0396-rotate-function/) | Medium |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/sunav1411/Leetcode_solns/tree/main/0453-minimum-moves-to-equal-array-elements/) | Medium |
@@ -68,6 +69,7 @@ here i add solns of leetcode ques i do so that i can make a record how many ques
 ## Brainteaser
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0319-bulb-switcher](https://github.com/sunav1411/Leetcode_solns/tree/main/0319-bulb-switcher/) | Medium |
 | [1025-divisor-game](https://github.com/sunav1411/Leetcode_solns/tree/main/1025-divisor-game/) | Easy |
 ## Game Theory
 | Problem Name | Difficulty |
