@@ -34,6 +34,7 @@ here i add solns of leetcode ques i do so that i can make a record how many ques
 | [3871-count-commas-in-range-ii](https://github.com/sunav1411/Leetcode_solns/tree/main/3871-count-commas-in-range-ii/) | Medium |
 | [3875-construct-uniform-parity-array-i](https://github.com/sunav1411/Leetcode_solns/tree/main/3875-construct-uniform-parity-array-i/) | Easy |
 | [3886-sum-of-sortable-integers](https://github.com/sunav1411/Leetcode_solns/tree/main/3886-sum-of-sortable-integers/) | Hard |
+| [3894-traffic-signal-color](https://github.com/sunav1411/Leetcode_solns/tree/main/3894-traffic-signal-color/) | Easy |
 ## Dynamic Programming
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -121,6 +122,7 @@ here i add solns of leetcode ques i do so that i can make a record how many ques
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/sunav1411/Leetcode_solns/tree/main/3841-palindromic-path-queries-in-a-tree/) | Hard |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/sunav1411/Leetcode_solns/tree/main/3863-minimum-operations-to-sort-a-string/) | Medium |
 | [3884-first-matching-character-from-both-ends](https://github.com/sunav1411/Leetcode_solns/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
+| [3894-traffic-signal-color](https://github.com/sunav1411/Leetcode_solns/tree/main/3894-traffic-signal-color/) | Easy |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/sunav1411/Leetcode_solns/tree/main/3970-shortest-path-with-at-most-k-consecutive-identical-characters/) | Medium |
 | [3983-subsequence-after-one-replacement](https://github.com/sunav1411/Leetcode_solns/tree/main/3983-subsequence-after-one-replacement/) | Medium |
 ## Simulation
@@ -134,6 +136,7 @@ here i add solns of leetcode ques i do so that i can make a record how many ques
 | [3498-reverse-degree-of-a-string](https://github.com/sunav1411/Leetcode_solns/tree/main/3498-reverse-degree-of-a-string/) | Easy |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/sunav1411/Leetcode_solns/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 | [3842-toggle-light-bulbs](https://github.com/sunav1411/Leetcode_solns/tree/main/3842-toggle-light-bulbs/) | Easy |
+| [3894-traffic-signal-color](https://github.com/sunav1411/Leetcode_solns/tree/main/3894-traffic-signal-color/) | Easy |
 ## Array
 | Problem Name | Difficulty |
 | ------- | ------- |
