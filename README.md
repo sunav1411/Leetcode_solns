@@ -108,6 +108,7 @@ here i add solns of leetcode ques i do so that i can make a record how many ques
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/sunav1411/Leetcode_solns/tree/main/1807-evaluate-the-bracket-pairs-of-a-string/) | Medium |
 | [1844-replace-all-digits-with-characters](https://github.com/sunav1411/Leetcode_solns/tree/main/1844-replace-all-digits-with-characters/) | Easy |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/sunav1411/Leetcode_solns/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
+| [2000-reverse-prefix-of-word](https://github.com/sunav1411/Leetcode_solns/tree/main/2000-reverse-prefix-of-word/) | Easy |
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/sunav1411/Leetcode_solns/tree/main/2060-check-if-an-original-string-exists-given-two-encoded-strings/) | Hard |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/sunav1411/Leetcode_solns/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/sunav1411/Leetcode_solns/tree/main/2243-calculate-digit-sum-of-a-string/) | Easy |
@@ -315,6 +316,7 @@ here i add solns of leetcode ques i do so that i can make a record how many ques
 | [1190-reverse-substrings-between-each-pair-of-parentheses](https://github.com/sunav1411/Leetcode_solns/tree/main/1190-reverse-substrings-between-each-pair-of-parentheses/) | Medium |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/sunav1411/Leetcode_solns/tree/main/1541-minimum-insertions-to-balance-a-parentheses-string/) | Medium |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/sunav1411/Leetcode_solns/tree/main/1614-maximum-nesting-depth-of-the-parentheses/) | Easy |
+| [2000-reverse-prefix-of-word](https://github.com/sunav1411/Leetcode_solns/tree/main/2000-reverse-prefix-of-word/) | Easy |
 | [2104-sum-of-subarray-ranges](https://github.com/sunav1411/Leetcode_solns/tree/main/2104-sum-of-subarray-ranges/) | Medium |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/sunav1411/Leetcode_solns/tree/main/3420-count-non-decreasing-subarrays-after-k-operations/) | Hard |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/sunav1411/Leetcode_solns/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
@@ -453,6 +455,7 @@ here i add solns of leetcode ques i do so that i can make a record how many ques
 | [0018-4sum](https://github.com/sunav1411/Leetcode_solns/tree/main/0018-4sum/) | Medium |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/sunav1411/Leetcode_solns/tree/main/1385-find-the-distance-value-between-two-arrays/) | Easy |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/sunav1411/Leetcode_solns/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
+| [2000-reverse-prefix-of-word](https://github.com/sunav1411/Leetcode_solns/tree/main/2000-reverse-prefix-of-word/) | Easy |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/sunav1411/Leetcode_solns/tree/main/2472-maximum-number-of-non-overlapping-palindrome-substrings/) | Hard |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/sunav1411/Leetcode_solns/tree/main/2911-minimum-changes-to-make-k-semi-palindromes/) | Hard |
 | [3884-first-matching-character-from-both-ends](https://github.com/sunav1411/Leetcode_solns/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
