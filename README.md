@@ -140,6 +140,7 @@ here i add solns of leetcode ques i do so that i can make a record how many ques
 ## Array
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0018-4sum](https://github.com/sunav1411/Leetcode_solns/tree/main/0018-4sum/) | Medium |
 | [0078-subsets](https://github.com/sunav1411/Leetcode_solns/tree/main/0078-subsets/) | Medium |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/sunav1411/Leetcode_solns/tree/main/0108-convert-sorted-array-to-binary-search-tree/) | Easy |
 | [0118-pascals-triangle](https://github.com/sunav1411/Leetcode_solns/tree/main/0118-pascals-triangle/) | Easy |
@@ -254,6 +255,7 @@ here i add solns of leetcode ques i do so that i can make a record how many ques
 ## Sorting
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0018-4sum](https://github.com/sunav1411/Leetcode_solns/tree/main/0018-4sum/) | Medium |
 | [0274-h-index](https://github.com/sunav1411/Leetcode_solns/tree/main/0274-h-index/) | Medium |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/sunav1411/Leetcode_solns/tree/main/0462-minimum-moves-to-equal-array-elements-ii/) | Medium |
 | [0594-longest-harmonious-subsequence](https://github.com/sunav1411/Leetcode_solns/tree/main/0594-longest-harmonious-subsequence/) | Easy |
@@ -439,6 +441,7 @@ here i add solns of leetcode ques i do so that i can make a record how many ques
 ## Two Pointers
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0018-4sum](https://github.com/sunav1411/Leetcode_solns/tree/main/0018-4sum/) | Medium |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/sunav1411/Leetcode_solns/tree/main/1385-find-the-distance-value-between-two-arrays/) | Easy |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/sunav1411/Leetcode_solns/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/sunav1411/Leetcode_solns/tree/main/2472-maximum-number-of-non-overlapping-palindrome-substrings/) | Hard |
