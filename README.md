@@ -144,6 +144,7 @@ here i add solns of leetcode ques i do so that i can make a record how many ques
 | [0078-subsets](https://github.com/sunav1411/Leetcode_solns/tree/main/0078-subsets/) | Medium |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/sunav1411/Leetcode_solns/tree/main/0108-convert-sorted-array-to-binary-search-tree/) | Easy |
 | [0118-pascals-triangle](https://github.com/sunav1411/Leetcode_solns/tree/main/0118-pascals-triangle/) | Easy |
+| [0200-number-of-islands](https://github.com/sunav1411/Leetcode_solns/tree/main/0200-number-of-islands/) | Medium |
 | [0209-minimum-size-subarray-sum](https://github.com/sunav1411/Leetcode_solns/tree/main/0209-minimum-size-subarray-sum/) | Medium |
 | [0274-h-index](https://github.com/sunav1411/Leetcode_solns/tree/main/0274-h-index/) | Medium |
 | [0396-rotate-function](https://github.com/sunav1411/Leetcode_solns/tree/main/0396-rotate-function/) | Medium |
@@ -334,6 +335,7 @@ here i add solns of leetcode ques i do so that i can make a record how many ques
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0116-populating-next-right-pointers-in-each-node](https://github.com/sunav1411/Leetcode_solns/tree/main/0116-populating-next-right-pointers-in-each-node/) | Medium |
+| [0200-number-of-islands](https://github.com/sunav1411/Leetcode_solns/tree/main/0200-number-of-islands/) | Medium |
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/sunav1411/Leetcode_solns/tree/main/0297-serialize-and-deserialize-binary-tree/) | Hard |
 | [0637-average-of-levels-in-binary-tree](https://github.com/sunav1411/Leetcode_solns/tree/main/0637-average-of-levels-in-binary-tree/) | Easy |
 | [0655-print-binary-tree](https://github.com/sunav1411/Leetcode_solns/tree/main/0655-print-binary-tree/) | Medium |
@@ -352,6 +354,7 @@ here i add solns of leetcode ques i do so that i can make a record how many ques
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0116-populating-next-right-pointers-in-each-node](https://github.com/sunav1411/Leetcode_solns/tree/main/0116-populating-next-right-pointers-in-each-node/) | Medium |
+| [0200-number-of-islands](https://github.com/sunav1411/Leetcode_solns/tree/main/0200-number-of-islands/) | Medium |
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/sunav1411/Leetcode_solns/tree/main/0297-serialize-and-deserialize-binary-tree/) | Hard |
 | [0301-remove-invalid-parentheses](https://github.com/sunav1411/Leetcode_solns/tree/main/0301-remove-invalid-parentheses/) | Hard |
 | [0637-average-of-levels-in-binary-tree](https://github.com/sunav1411/Leetcode_solns/tree/main/0637-average-of-levels-in-binary-tree/) | Easy |
@@ -430,6 +433,7 @@ here i add solns of leetcode ques i do so that i can make a record how many ques
 ## Matrix
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0200-number-of-islands](https://github.com/sunav1411/Leetcode_solns/tree/main/0200-number-of-islands/) | Medium |
 | [0835-image-overlap](https://github.com/sunav1411/Leetcode_solns/tree/main/0835-image-overlap/) | Medium |
 | [1267-count-servers-that-communicate](https://github.com/sunav1411/Leetcode_solns/tree/main/1267-count-servers-that-communicate/) | Medium |
 | [1992-find-all-groups-of-farmland](https://github.com/sunav1411/Leetcode_solns/tree/main/1992-find-all-groups-of-farmland/) | Medium |
@@ -513,6 +517,7 @@ here i add solns of leetcode ques i do so that i can make a record how many ques
 ## Union-Find
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0200-number-of-islands](https://github.com/sunav1411/Leetcode_solns/tree/main/0200-number-of-islands/) | Medium |
 | [1202-smallest-string-with-swaps](https://github.com/sunav1411/Leetcode_solns/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [1267-count-servers-that-communicate](https://github.com/sunav1411/Leetcode_solns/tree/main/1267-count-servers-that-communicate/) | Medium |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/sunav1411/Leetcode_solns/tree/main/1569-number-of-ways-to-reorder-array-to-get-same-bst/) | Hard |
