@@ -63,6 +63,7 @@ here i add solns of leetcode ques i do so that i can make a record how many ques
 | [3414-maximum-score-of-non-overlapping-intervals](https://github.com/sunav1411/Leetcode_solns/tree/main/3414-maximum-score-of-non-overlapping-intervals/) | Hard |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/sunav1411/Leetcode_solns/tree/main/3500-minimum-cost-to-divide-array-into-subarrays/) | Hard |
 | [3524-find-x-value-of-array-i](https://github.com/sunav1411/Leetcode_solns/tree/main/3524-find-x-value-of-array-i/) | Medium |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/sunav1411/Leetcode_solns/tree/main/3530-maximum-profit-from-valid-topological-order-in-dag/) | Hard |
 | [3665-twisted-mirror-path-count](https://github.com/sunav1411/Leetcode_solns/tree/main/3665-twisted-mirror-path-count/) | Medium |
 | [3693-climbing-stairs-ii](https://github.com/sunav1411/Leetcode_solns/tree/main/3693-climbing-stairs-ii/) | Medium |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/sunav1411/Leetcode_solns/tree/main/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element/) | Medium |
@@ -191,6 +192,7 @@ here i add solns of leetcode ques i do so that i can make a record how many ques
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/sunav1411/Leetcode_solns/tree/main/3500-minimum-cost-to-divide-array-into-subarrays/) | Hard |
 | [3524-find-x-value-of-array-i](https://github.com/sunav1411/Leetcode_solns/tree/main/3524-find-x-value-of-array-i/) | Medium |
 | [3525-find-x-value-of-array-ii](https://github.com/sunav1411/Leetcode_solns/tree/main/3525-find-x-value-of-array-ii/) | Hard |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/sunav1411/Leetcode_solns/tree/main/3530-maximum-profit-from-valid-topological-order-in-dag/) | Hard |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/sunav1411/Leetcode_solns/tree/main/3619-count-islands-with-total-value-divisible-by-k/) | Medium |
 | [3644-maximum-k-to-sort-a-permutation](https://github.com/sunav1411/Leetcode_solns/tree/main/3644-maximum-k-to-sort-a-permutation/) | Medium |
 | [3665-twisted-mirror-path-count](https://github.com/sunav1411/Leetcode_solns/tree/main/3665-twisted-mirror-path-count/) | Medium |
@@ -251,6 +253,7 @@ here i add solns of leetcode ques i do so that i can make a record how many ques
 | [0672-bulb-switcher-ii](https://github.com/sunav1411/Leetcode_solns/tree/main/0672-bulb-switcher-ii/) | Medium |
 | [1238-circular-permutation-in-binary-representation](https://github.com/sunav1411/Leetcode_solns/tree/main/1238-circular-permutation-in-binary-representation/) | Medium |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/sunav1411/Leetcode_solns/tree/main/2897-apply-operations-on-array-to-maximize-sum-of-squares/) | Hard |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/sunav1411/Leetcode_solns/tree/main/3530-maximum-profit-from-valid-topological-order-in-dag/) | Hard |
 | [3644-maximum-k-to-sort-a-permutation](https://github.com/sunav1411/Leetcode_solns/tree/main/3644-maximum-k-to-sort-a-permutation/) | Medium |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/sunav1411/Leetcode_solns/tree/main/3841-palindromic-path-queries-in-a-tree/) | Hard |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/sunav1411/Leetcode_solns/tree/main/3882-minimum-xor-path-in-a-grid/) | Medium |
@@ -538,6 +541,7 @@ here i add solns of leetcode ques i do so that i can make a record how many ques
 | ------- | ------- |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/sunav1411/Leetcode_solns/tree/main/1203-sort-items-by-groups-respecting-dependencies/) | Hard |
 | [2097-valid-arrangement-of-pairs](https://github.com/sunav1411/Leetcode_solns/tree/main/2097-valid-arrangement-of-pairs/) | Hard |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/sunav1411/Leetcode_solns/tree/main/3530-maximum-profit-from-valid-topological-order-in-dag/) | Hard |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/sunav1411/Leetcode_solns/tree/main/3970-shortest-path-with-at-most-k-consecutive-identical-characters/) | Medium |
 ## Shortest Path
 | Problem Name | Difficulty |
@@ -584,6 +588,7 @@ here i add solns of leetcode ques i do so that i can make a record how many ques
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/sunav1411/Leetcode_solns/tree/main/1203-sort-items-by-groups-respecting-dependencies/) | Hard |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/sunav1411/Leetcode_solns/tree/main/3530-maximum-profit-from-valid-topological-order-in-dag/) | Hard |
 ## Directed Acyclic Graph
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -608,4 +613,8 @@ here i add solns of leetcode ques i do so that i can make a record how many ques
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/sunav1411/Leetcode_solns/tree/main/3500-minimum-cost-to-divide-array-into-subarrays/) | Hard |
+## Bitmask
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/sunav1411/Leetcode_solns/tree/main/3530-maximum-profit-from-valid-topological-order-in-dag/) | Hard |
 <!---LeetCode Topics End-->
