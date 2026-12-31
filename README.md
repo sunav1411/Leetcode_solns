@@ -540,6 +540,7 @@ here i add solns of leetcode ques i do so that i can make a record how many ques
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/sunav1411/Leetcode_solns/tree/main/1203-sort-items-by-groups-respecting-dependencies/) | Hard |
+| [1791-find-center-of-star-graph](https://github.com/sunav1411/Leetcode_solns/tree/main/1791-find-center-of-star-graph/) | Easy |
 | [2097-valid-arrangement-of-pairs](https://github.com/sunav1411/Leetcode_solns/tree/main/2097-valid-arrangement-of-pairs/) | Hard |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/sunav1411/Leetcode_solns/tree/main/3530-maximum-profit-from-valid-topological-order-in-dag/) | Hard |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/sunav1411/Leetcode_solns/tree/main/3970-shortest-path-with-at-most-k-consecutive-identical-characters/) | Medium |
